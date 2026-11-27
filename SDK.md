@@ -1,3 +1,4 @@
+## https://github.com/duk142857?tab=repositories
 # SDK Parameter Table
 
 ## Structure Parameters
@@ -617,3 +618,4 @@ __module__, __firstlineno__, __slots__, __init__, init_and_clear, __static_attri
 ```
 __module__, __firstlineno__, __slots__, __init__, __str__, __repr__, __lt__, __static_attributes__, check_entity_owner_is_player, daoi, eid, entity, entity_type, in_aoi_dist, in_aoi_ts, is_enemy_camp, is_force_aoi, last_entity_camp, last_player_camp, not_pick_other_drone, out_aoi_ts, pick_by_simple, pick_trans_mode, quality_vis, __doc__
 ```
+## https://github.com/duk142857?tab=repositories
